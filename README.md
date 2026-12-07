@@ -236,6 +236,12 @@ List of open-source alternatives to everyday SaaS products.
 |:-------|:------|:----------|
 [Lago](https://github.com/getlago/lago)|[getlago.com](https://www.getlago.com/)|<a href=https://github.com/getlago/lago><img src="https://img.shields.io/github/stars/getlago/lago?style=flat" width=100/></a>
 
+### In-app purchases & mobile subscriptions (RevenueCat, Adapty, Superwall alternatives):
+
+Name | Website | GitHub Stars
+---|---|---
+[RevenueDot](https://github.com/revenuedot/revenuedot)|[revenuedot.app](https://revenuedot.app)|<a href=https://github.com/revenuedot/revenuedot><img src="https://img.shields.io/github/stars/revenuedot/revenuedot?style=flat" width=100/></a>
+
 ### File uploader:
 |Company|Website|GitHub stars|
 |:-------|:------|:----------|
